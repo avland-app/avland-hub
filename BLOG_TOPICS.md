@@ -32,7 +32,7 @@ Audience key: **O** = AV company owners/PMs, **F** = AV freelancers, **I** = ins
 | 20 | 7 | Wed | F | Tracking unpaid invoices as a freelancer | track unpaid invoices freelancer | How you follow up on late payments in review |
 | 21 | 7 | Fri | I | From approved install quote to material list | av installation material list | Materials that are easy to forget | done |
 | 22 | 8 | Mon | O | Deposits and cancellation terms for AV rentals | av rental deposit policy | Your deposit % and cancellation rule | |
-| 23 | 8 | Wed | F | How much to charge as an AV technician | freelance av technician rates | Bay Area range you've seen (no names) | |
+| 23 | 8 | Wed | F | How much to charge as an AV technician | freelance av technician rates | Bay Area range you've seen (no names) |in review |
 | 24 | 8 | Fri | O | Rental software for small AV companies compared | av rental software small business | What you tried before building GaffDesk | |
 | 25 | 9 | Mon | O | Delivery, setup and strike fees explained | av delivery setup strike fees | How you price delivery and strike | |
 | 26 | 9 | Wed | F | Make your invoices look professional | professional av invoice | What clients have commented on | |
@@ -43,7 +43,7 @@ Audience key: **O** = AV company owners/PMs, **F** = AV freelancers, **I** = ins
 | 31 | 11 | Mon | A | Sales tax on AV rentals and labor (varies by state) | av rental sales tax | How California treats your jobs (general) | done |
 | 32 | 11 | Wed | O | Building the AV budget for an event | event av budget | A budget range for a typical event | |
 | 33 | 11 | Fri | I | Estimating labor hours for AV installs | av installation labor estimate | Hours a typical room takes | in review |
-| 34 | 12 | Mon | A | From quote to invoice without retyping | av quote to invoice | Your old process before GaffDesk | |
+| 34 | 12 | Mon | A | From quote to invoice without retyping | av quote to invoice | Your old process before GaffDesk | in review |
 | 35 | 12 | Wed | A | 7 AV quoting mistakes that cost money | av quoting mistakes | A mistake that cost you money | |
 | 36 | 12 | Fri | A | How to choose AV quoting software | av quoting software | What mattered most when you built GaffDesk | |
 
