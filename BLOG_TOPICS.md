@@ -35,7 +35,7 @@ Audience key: **O** = AV company owners/PMs, **F** = AV freelancers, **I** = ins
 | 23 | 8 | Wed | F | How much to charge as an AV technician | freelance av technician rates | Bay Area range you've seen (no names) |in review |
 | 24 | 8 | Fri | O | Rental software for small AV companies compared | av rental software small business | What you tried before building GaffDesk | |
 | 25 | 9 | Mon | O | Delivery, setup and strike fees explained | av delivery setup strike fees | How you price delivery and strike | |
-| 26 | 9 | Wed | F | Make your invoices look professional | professional av invoice | What clients have commented on | |
+| 26 | 9 | Wed | F | Make your invoices look professional | professional av invoice | What clients have commented on | in review |
 | 27 | 9 | Fri | O | QuickBooks for AV companies: what it does and doesn't | quickbooks for av companies | How you use QuickBooks today | |
 | 28 | 10 | Mon | O | How to quote an LED wall rental | led wall rental quote | A real LED wall job: size, processor, crew | |
 | 29 | 10 | Wed | F | Keeping track of the AV companies you work for | av freelancer clients | How many companies you bill in a year | |
