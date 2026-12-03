@@ -2,6 +2,42 @@
   "homeUpdated": "2026-10-20",
   "posts": [
     {
+      "slug": "professional-av-invoice",
+      "title": "How to make a professional AV invoice",
+      "description": "Make a professional AV invoice that gets approved: page layout, clear line items, a clean PDF and a two-minute check before you send it.",
+      "keyword": "professional av invoice",
+      "date": "2026-12-16",
+      "published": true,
+      "readMinutes": 5,
+      "image": "professional-av-invoice.jpg",
+      "imageAlt": "How to make a professional AV invoice",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "freelance-av-invoice",
+        "av-freelancer-payment-terms"
+      ],
+      "faq": [
+        {
+          "q": "What makes an AV invoice look professional?",
+          "a": "A clear header with your business details, a unique invoice number, the show and dates, line items with quantity and rate, one obvious balance due, a due date and payment instructions."
+        },
+        {
+          "q": "Should I put my logo on a freelance invoice?",
+          "a": "It helps people recognize your invoice, but it isn't what gets you paid. If you don't have a logo, set your business name in clean, larger type and keep the rest consistent."
+        },
+        {
+          "q": "Should I itemize or bill one total?",
+          "a": "Itemize, unless your written agreement is a flat fee. For a flat fee, bill that amount with a line describing the scope and dates, and list any approved extras separately."
+        },
+        {
+          "q": "What file format should I send an invoice in?",
+          "a": "PDF, unless the client's system asks for something else, such as entry through a vendor portal."
+        }
+      ],
+      "cta": "Send invoices with your logo and terms on every PDF. 7 days free, no card needed."
+    },
+    {
       "slug": "track-unpaid-invoices-freelancer",
       "title": "How to track unpaid invoices as an AV freelancer",
       "description": "Track unpaid invoices as an AV freelancer: what to log, how to sort by age, a weekly check, and what to do when an invoice is stuck.",
