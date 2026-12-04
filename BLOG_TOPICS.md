@@ -22,28 +22,28 @@ Audience key: **O** = AV company owners/PMs, **F** = AV freelancers, **I** = ins
 | 10 | 4 | Mon | O | Quoting gear you don't own: sub-rentals done right | av sub rental | How you mark up a sub-rental | done |
 | 11 | 4 | Wed | F | Parking, travel and kit fees on a freelance invoice | freelance av invoice expenses | Expenses you add and how you word them | done |
 | 12 | 4 | Fri | O | How to stop double-booking AV gear | av equipment availability | A near-miss with overlapping shows | done |
-| 13 | 5 | Mon | O | Quote revisions: keeping Rev A, B and C straight | av quote revisions | A job that went through several revisions | in review |
+| 13 | 5 | Mon | O | Quote revisions: keeping Rev A, B and C straight | av quote revisions | A job that went through several revisions | done |
 | 14 | 5 | Wed | F | Payment terms that get freelancers paid faster | av freelancer payment terms | Your terms and how long companies really take | done |
 | 15 | 5 | Fri | A | Spreadsheet vs software for AV quoting | av quoting spreadsheet | What broke in your Excel workflow | done |
 | 16 | 6 | Mon | O | How to quote AV crew positions (A1, V1, L1, TD) | av crew positions | Rates or roles you list on quotes | in review |
 | 17 | 6 | Wed | F | 1099 basics for AV freelancers (not tax advice) | av freelancer 1099 | Nothing personal; general facts only | done |
-| 18 | 6 | Fri | O | How to quote a corporate event AV package | corporate event av quote | A typical breakout + general session setup | |
+| 18 | 6 | Fri | O | How to quote a corporate event AV package | corporate event av quote | A typical breakout + general session setup | in review |
 | 19 | 7 | Mon | O | AV kits: bundle gear so nothing gets left off | av equipment kits | One kit you always send together | |
-| 20 | 7 | Wed | F | Tracking unpaid invoices as a freelancer | track unpaid invoices freelancer | How you follow up on late payments in review |
+| 20 | 7 | Wed | F | Tracking unpaid invoices as a freelancer | track unpaid invoices freelancer | How you follow up on late payments | done |
 | 21 | 7 | Fri | I | From approved install quote to material list | av installation material list | Materials that are easy to forget | done |
 | 22 | 8 | Mon | O | Deposits and cancellation terms for AV rentals | av rental deposit policy | Your deposit % and cancellation rule | |
-| 23 | 8 | Wed | F | How much to charge as an AV technician | freelance av technician rates | Bay Area range you've seen (no names) | |
+| 23 | 8 | Wed | F | How much to charge as an AV technician | freelance av technician rates | Bay Area range you've seen (no names) |in review |
 | 24 | 8 | Fri | O | Rental software for small AV companies compared | av rental software small business | What you tried before building GaffDesk | |
 | 25 | 9 | Mon | O | Delivery, setup and strike fees explained | av delivery setup strike fees | How you price delivery and strike | |
-| 26 | 9 | Wed | F | Make your invoices look professional | professional av invoice | What clients have commented on | |
+| 26 | 9 | Wed | F | Make your invoices look professional | professional av invoice | What clients have commented on | in review |
 | 27 | 9 | Fri | O | QuickBooks for AV companies: what it does and doesn't | quickbooks for av companies | How you use QuickBooks today | |
 | 28 | 10 | Mon | O | How to quote an LED wall rental | led wall rental quote | A real LED wall job: size, processor, crew | |
 | 29 | 10 | Wed | F | Keeping track of the AV companies you work for | av freelancer clients | How many companies you bill in a year | |
 | 30 | 10 | Fri | O | How to quote a livestream production | livestream production quote | A livestream setup you've run | |
 | 31 | 11 | Mon | A | Sales tax on AV rentals and labor (varies by state) | av rental sales tax | How California treats your jobs (general) | done |
 | 32 | 11 | Wed | O | Building the AV budget for an event | event av budget | A budget range for a typical event | |
-| 33 | 11 | Fri | I | Estimating labor hours for AV installs | av installation labor estimate | Hours a typical room takes | in review |
-| 34 | 12 | Mon | A | From quote to invoice without retyping | av quote to invoice | Your old process before GaffDesk | |
+| 33 | 11 | Fri | I | Estimating labor hours for AV installs | av installation labor estimate | Hours a typical room takes | done |
+| 34 | 12 | Mon | A | From quote to invoice without retyping | av quote to invoice | Your old process before GaffDesk | in review |
 | 35 | 12 | Wed | A | 7 AV quoting mistakes that cost money | av quoting mistakes | A mistake that cost you money | |
 | 36 | 12 | Fri | A | How to choose AV quoting software | av quoting software | What mattered most when you built GaffDesk | |
 

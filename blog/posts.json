@@ -2,6 +2,78 @@
   "homeUpdated": "2026-10-20",
   "posts": [
     {
+      "slug": "track-unpaid-invoices-freelancer",
+      "title": "How to track unpaid invoices as an AV freelancer",
+      "description": "Track unpaid invoices as an AV freelancer: what to log, how to sort by age, a weekly check, and what to do when an invoice is stuck.",
+      "keyword": "track unpaid invoices freelancer",
+      "date": "2026-12-02",
+      "published": true,
+      "readMinutes": 6,
+      "image": "track-unpaid-invoices-freelancer.jpg",
+      "imageAlt": "How to track unpaid invoices as an AV freelancer",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "av-freelancer-payment-terms",
+        "freelance-av-invoice-expenses"
+      ],
+      "faq": [
+        {
+          "q": "How do I keep track of unpaid invoices as a freelancer?",
+          "a": "Keep one list with invoice number, company, amount, due date and status. Add each invoice the day you send it, sort by how overdue it is, and review it once a week."
+        },
+        {
+          "q": "When is an invoice officially overdue?",
+          "a": "When the due date in your agreement has passed. If you stated Net 15 or Net 30 from the invoice date, the due date is that many days after you sent it. If no due date was agreed, ask which date applies before you follow up."
+        },
+        {
+          "q": "How soon should I follow up on a late invoice?",
+          "a": "A few days after the due date for a first, friendly check. Earlier is fine if you never confirmed the invoice arrived."
+        },
+        {
+          "q": "Should I stop working for a company that pays late?",
+          "a": "Many freelancers pause new bookings until the overdue invoice is paid. Decide your rule before the next gig and say it plainly if it comes up."
+        }
+      ],
+      "cta": "Keep your rates and clients saved and send invoices fast. 7 days free, no card needed."
+    },
+    {
+      "slug": "av-quote-revisions",
+      "title": "Quote revisions: keeping Rev A, B and C straight",
+      "description": "AV quote revisions: how to label Rev A, B and C, what to put in the change note, and rules that keep the client and crew on the same version.",
+      "keyword": "av quote revisions",
+      "date": "2026-11-30",
+      "published": true,
+      "readMinutes": 4,
+      "image": "av-quote-revisions.jpg",
+      "imageAlt": "Quote revisions: keeping Rev A, B and C straight",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "how-to-write-an-av-quote",
+        "av-pull-sheet"
+      ],
+      "faq": [
+        {
+          "q": "What does Rev A, Rev B mean on a quote?",
+          "a": "They are revision letters. Rev A is the first version sent to the client, Rev B is the next version after a change, and so on. The highest letter is the current one."
+        },
+        {
+          "q": "Should I overwrite the old quote or save a new version?",
+          "a": "Save a new version. Keep every sent revision as it was sent, so you can show what the client saw and approved at each step."
+        },
+        {
+          "q": "Do I need a new quote number for each revision?",
+          "a": "No. Keep one quote number and change the letter. A new number makes it look like a different job and makes it harder to find the history."
+        },
+        {
+          "q": "How do I tell the client which version is current?",
+          "a": "State it in the email and at the top of the quote: \"Rev C replaces Rev B,\" plus a one-line note on what changed."
+        }
+      ],
+      "cta": "Keep every revision saved and send the approved quote straight to an invoice."
+    },
+    {
       "slug": "av-freelancer-payment-terms",
       "title": "Payment terms that get AV freelancers paid faster",
       "description": "Payment terms for AV freelancers: what to write, which phrases stall payment, what California requires, and how to follow up on late invoices.",
@@ -575,6 +647,41 @@
         }
       ],
       "cta": "Keep gear, crew and fees on separate quote lines. 7 days free, no card needed."
+    },
+    {
+      "slug": "av-installation-labor-estimate",
+      "title": "How to estimate labor hours for AV installs",
+      "description": "Estimate AV installation labor hours room by room: split tasks, adjust for site conditions, and add programming, travel and contingency.",
+      "keyword": "av installation labor estimate",
+      "date": "2026-12-04",
+      "published": true,
+      "readMinutes": 5,
+      "image": "av-installation-labor-estimate.jpg",
+      "imageAlt": "How to estimate labor hours for AV installs",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "av-installation-quote",
+        "av-installation-material-list"
+      ],
+      "faq": [
+        {
+          "q": "How do I estimate labor hours for an AV install?",
+          "a": "Break each room into tasks, assign base times from your past jobs or an industry guide, adjust for site conditions, then add programming, commissioning, travel and a contingency."
+        },
+        {
+          "q": "Are there standard labor hours for AV installation?",
+          "a": "Industry groups such as the NSCA publish labor unit surveys, but they are starting points that you adjust for each job. Your own records from past installs are usually more accurate."
+        },
+        {
+          "q": "How much contingency should I add?",
+          "a": "There is no fixed number. Use a higher percentage for first visits, old buildings and unclear scope, and a lower one for repeat work on sites you know."
+        },
+        {
+          "q": "Should programming be in the install hours?",
+          "a": "Quote it as its own line. Programming and commissioning are real labor, and hiding them inside general install time makes the estimate impossible to check afterward."
+        }
+      ]
     },
     {
       "slug": "freelance-av-technician-rates",
