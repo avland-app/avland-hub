@@ -682,6 +682,41 @@
           "a": "Quote it as its own line. Programming and commissioning are real labor, and hiding them inside general install time makes the estimate impossible to check afterward."
         }
       ]
+    },
+    {
+      "slug": "av-quoting-mistakes",
+      "title": "7 AV quoting mistakes that cost money",
+      "description": "Seven AV quoting mistakes that cost money, from missed crew hours to unmarked sub-rentals, with a fix for each and a pre-send checklist.",
+      "keyword": "av quoting mistakes",
+      "date": "2026-12-18",
+      "published": true,
+      "readMinutes": 5,
+      "image": "av-quoting-mistakes.jpg",
+      "imageAlt": "7 AV quoting mistakes that cost money",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "how-to-write-an-av-quote",
+        "av-crew-overtime-calculation"
+      ],
+      "faq": [
+        {
+          "q": "What is the most common AV quoting mistake?",
+          "a": "Underquoting labor is one of the easiest to make, especially by pricing the show hours and leaving out prep, travel, load-in, rehearsal, strike and overtime."
+        },
+        {
+          "q": "What should I do if I find a mistake after the client approves?",
+          "a": "Tell the client early and plainly, check what your terms say, and decide whether to honor the price or propose a written revision. Don't surprise them on the invoice."
+        },
+        {
+          "q": "Should I add a contingency line to an AV quote?",
+          "a": "It can help when the scope is unclear. Another option is to write your assumptions and your rate for changes, so extra work has an agreed price."
+        },
+        {
+          "q": "How long should an AV quote stay valid?",
+          "a": "There is no standard period. Pick one that reflects how fast your gear availability, crew and sub-rental prices change, and print the expiry date on the quote."
+        }
+      ]
     }
   ]
 }
