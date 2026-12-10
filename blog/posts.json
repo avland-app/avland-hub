@@ -718,39 +718,40 @@
       ]
     },
     {
-      "slug": "av-quoting-mistakes",
-      "title": "7 AV quoting mistakes that cost money",
-      "description": "Seven AV quoting mistakes that cost money, from missed crew hours to unmarked sub-rentals, with a fix for each and a pre-send checklist.",
-      "keyword": "av quoting mistakes",
-      "date": "2026-12-18",
+      "slug": "freelance-av-technician-rates",
+      "title": "How much to charge as a freelance AV technician",
+      "description": "How much should a freelance AV technician charge? Build your day rate from a BLS wage benchmark, your costs and the days you really book.",
+      "keyword": "freelance av technician rates",
+      "date": "2026-12-10",
       "published": true,
-      "readMinutes": 5,
-      "image": "av-quoting-mistakes.jpg",
-      "imageAlt": "7 AV quoting mistakes that cost money",
+      "readMinutes": 6,
+      "image": "freelance-av-technician-rates.jpg",
+      "imageAlt": "How much to charge as a freelance AV technician",
       "imageWidth": 1600,
       "imageHeight": 900,
       "related": [
-        "how-to-write-an-av-quote",
+        "av-freelancer-day-rate",
         "av-crew-overtime-calculation"
       ],
       "faq": [
         {
-          "q": "What is the most common AV quoting mistake?",
-          "a": "Underquoting labor is one of the easiest to make, especially by pricing the show hours and leaving out prep, travel, load-in, rehearsal, strike and overtime."
+          "q": "How much should a freelance AV technician charge per day?",
+          "a": "It depends on position, market and experience. Work it out from the income you need divided by the days you realistically book, then compare it to what local AV companies pay for the same role."
         },
         {
-          "q": "What should I do if I find a mistake after the client approves?",
-          "a": "Tell the client early and plainly, check what your terms say, and decide whether to honor the price or propose a written revision. Don't surprise them on the invoice."
+          "q": "Is the BLS median wage what I should charge?",
+          "a": "No. It is a median wage for employees across a whole occupation. A freelancer also covers taxes, insurance, kit and unbooked days, so the rate you need is usually higher."
         },
         {
-          "q": "Should I add a contingency line to an AV quote?",
-          "a": "It can help when the scope is unclear. Another option is to write your assumptions and your rate for changes, so extra work has an agreed price."
+          "q": "Should I charge the same rate to every client?",
+          "a": "Keep one rate per position and change it deliberately. Some freelancers offer a lower rate for steady repeat work, but write it down."
         },
         {
-          "q": "How long should an AV quote stay valid?",
-          "a": "There is no standard period. Pick one that reflects how fast your gear availability, crew and sub-rental prices change, and print the expiry date on the quote."
+          "q": "How often should I raise my rates?",
+          "a": "At least once a year, or sooner if you are regularly booked solid. Apply it to new clients first."
         }
-      ]
+      ],
+      "cta": "Save your rates once and bill hours with overtime split for you. 7 days free, no card needed."
     }
   ]
 }
