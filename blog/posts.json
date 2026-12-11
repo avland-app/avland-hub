@@ -2,6 +2,42 @@
   "homeUpdated": "2026-10-20",
   "posts": [
     {
+      "slug": "av-freelancer-clients",
+      "title": "Keeping track of the AV companies you work for",
+      "description": "How AV freelancers keep track of the companies they work for: what to record for each client, invoice rules, W-9s and a year-end review.",
+      "keyword": "av freelancer clients",
+      "date": "2026-12-23",
+      "published": true,
+      "readMinutes": 6,
+      "image": "av-freelancer-clients.jpg",
+      "imageAlt": "Keeping track of the AV companies you work for",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "track-unpaid-invoices-freelancer",
+        "freelance-av-technician-rates"
+      ],
+      "faq": [
+        {
+          "q": "How many AV companies should a freelancer work for?",
+          "a": "There's no right number, but relying on one company for almost all your work is risky. Many freelancers aim for a few regulars plus occasional calls from others."
+        },
+        {
+          "q": "Do I need a CRM to track AV clients?",
+          "a": "No. A spreadsheet or the client list in your invoicing tool is enough, as long as every company has the same fields: booking contact, billing contact, invoice rules, rates, terms, W-9 date, days to pay and notes."
+        },
+        {
+          "q": "Who should my invoice go to: the PM or accounts payable?",
+          "a": "Accounts payable, or whoever the company tells you handles invoices. Copy the PM if they want to see it. Ask on the first booking and write the answer down."
+        },
+        {
+          "q": "When should I send a W-9 to an AV company?",
+          "a": "When they ask, which is usually before your first payment. Sending it with your first invoice avoids a delay. Log the date so you know who has a current copy."
+        }
+      ],
+      "cta": "Keep the AV companies you bill and your rates saved, and send invoices fast. 7 days free, no card needed."
+    },
+    {
       "slug": "av-crew-positions",
       "title": "How to quote AV crew positions (A1, V1, L1, TD)",
       "description": "AV crew positions explained: what A1, V1, L1 and TD mean, how to price each role, and how to write crew on a quote so clients understand it.",
