@@ -752,6 +752,37 @@
         }
       ],
       "cta": "Save your rates once and bill hours with overtime split for you. 7 days free, no card needed."
+    },
+    {
+      "slug": "av-quote-to-invoice",
+      "title": "From AV quote to invoice without retyping",
+      "description": "AV quote to invoice without retyping: what carries over, how to handle changes and deposits, and a five-minute routine to bill the same day.",
+      "keyword": "av quote to invoice",
+      "date": "2026-12-11",
+      "published": true,
+      "readMinutes": 5,
+      "image": "av-quote-to-invoice.jpg",
+      "imageAlt": "From AV quote to invoice without retyping",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "how-to-write-an-av-quote",
+        "av-pull-sheet"
+      ],
+      "faq": [
+        {
+          "q": "Should an invoice match the quote exactly?",
+          "a": "It should match the approved quote except for changes that happened after approval. List those changes clearly so the client can see why the total moved."
+        },
+        {
+          "q": "What if the final total is different from the quote?",
+          "a": "Explain each difference as a line on the invoice, such as an added item or extra hours. If the change is large, send a revised quote for approval before invoicing."
+        },
+        {
+          "q": "When should I send the invoice?",
+          "a": "As soon as the job wraps, ideally the same day. Count the due date from the invoice date, and put the payment terms on the invoice itself."
+        }
+      ]
     }
   ]
 }
