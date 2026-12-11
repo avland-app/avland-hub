@@ -28,7 +28,7 @@ Audience key: **O** = AV company owners/PMs, **F** = AV freelancers, **I** = ins
 | 16 | 6 | Mon | O | How to quote AV crew positions (A1, V1, L1, TD) | av crew positions | Rates or roles you list on quotes | done |
 | 17 | 6 | Wed | F | 1099 basics for AV freelancers (not tax advice) | av freelancer 1099 | Nothing personal; general facts only | done |
 | 18 | 6 | Fri | O | How to quote a corporate event AV package | corporate event av quote | A typical breakout + general session setup | in review |
-| 19 | 7 | Mon | O | AV kits: bundle gear so nothing gets left off | av equipment kits | One kit you always send together | |
+| 19 | 7 | Mon | O | AV kits: bundle gear so nothing gets left off | av equipment kits | One kit you always send together | in review |
 | 20 | 7 | Wed | F | Tracking unpaid invoices as a freelancer | track unpaid invoices freelancer | How you follow up on late payments | done |
 | 21 | 7 | Fri | I | From approved install quote to material list | av installation material list | Materials that are easy to forget | done |
 | 22 | 8 | Mon | O | Deposits and cancellation terms for AV rentals | av rental deposit policy | Your deposit % and cancellation rule | |
@@ -43,7 +43,7 @@ Audience key: **O** = AV company owners/PMs, **F** = AV freelancers, **I** = ins
 | 31 | 11 | Mon | A | Sales tax on AV rentals and labor (varies by state) | av rental sales tax | How California treats your jobs (general) | done |
 | 32 | 11 | Wed | O | Building the AV budget for an event | event av budget | A budget range for a typical event | |
 | 33 | 11 | Fri | I | Estimating labor hours for AV installs | av installation labor estimate | Hours a typical room takes | done |
-| 34 | 12 | Mon | A | From quote to invoice without retyping | av quote to invoice | Your old process before GaffDesk | in review |
+| 34 | 12 | Mon | A | From quote to invoice without retyping | av quote to invoice | Your old process before GaffDesk | done |
 | 35 | 12 | Wed | A | 7 AV quoting mistakes that cost money | av quoting mistakes | A mistake that cost you money | in review |
 | 36 | 12 | Fri | A | How to choose AV quoting software | av quoting software | What mattered most when you built GaffDesk | |
 
