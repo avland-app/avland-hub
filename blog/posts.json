@@ -783,6 +783,37 @@
           "a": "As soon as the job wraps, ideally the same day. Count the due date from the invoice date, and put the payment terms on the invoice itself."
         }
       ]
+    },
+    {
+      "slug": "av-quoting-software",
+      "title": "How to choose AV quoting software",
+      "description": "How to choose AV quoting software: what to test with a real job, what to ask about price and records, and which features you can skip.",
+      "keyword": "av quoting software",
+      "date": "2026-12-25",
+      "published": true,
+      "readMinutes": 5,
+      "image": "av-quoting-software.jpg",
+      "imageAlt": "How to choose AV quoting software",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "av-quoting-spreadsheet",
+        "how-to-write-an-av-quote"
+      ],
+      "faq": [
+        {
+          "q": "What is AV quoting software?",
+          "a": "It is software that builds client quotes for audio, video and lighting work from your saved gear and labor rates. Better tools for AV also handle rental days, overtime, kits, revisions and turning the quote into an invoice."
+        },
+        {
+          "q": "Can I use general invoicing software for AV quotes?",
+          "a": "You can if your jobs are simple: a few items, one day and flat labor. Once you have multi-day pricing, overtime or repeated revisions, test whether it handles them without manual math."
+        },
+        {
+          "q": "How long should I trial quoting software?",
+          "a": "Long enough to quote one real past job from start to invoice, including a client change. That often fits in an afternoon. Use the rest of the trial on a live quote."
+        }
+      ]
     }
   ]
 }
