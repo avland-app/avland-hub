@@ -783,6 +783,41 @@
           "a": "As soon as the job wraps, ideally the same day. Count the due date from the invoice date, and put the payment terms on the invoice itself."
         }
       ]
+    },
+    {
+      "slug": "av-equipment-kits",
+      "title": "AV kits: bundle gear so nothing gets left off",
+      "description": "How to build AV equipment kits: what goes inside, how to price them, and how to show kits on a quote and pull sheet so nothing gets left behind.",
+      "keyword": "av equipment kits",
+      "date": "2026-12-21",
+      "published": true,
+      "readMinutes": 5,
+      "image": "av-equipment-kits.jpg",
+      "imageAlt": "AV kits: bundle gear so nothing gets left off",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "av-pull-sheet",
+        "av-equipment-rental-rates"
+      ],
+      "faq": [
+        {
+          "q": "What is an AV equipment kit?",
+          "a": "A named bundle of gear that always goes out together, such as a wireless mic with its receiver, antennas, power supply, cables and batteries. It's quoted as one line and pulled as a full parts list."
+        },
+        {
+          "q": "Should I charge for cables and adapters inside a kit?",
+          "a": "Most shops include them in the kit price rather than billing each one. What matters is doing it the same way on every quote, so clients don't see cables billed on one job and free on the next."
+        },
+        {
+          "q": "How many kits should a small AV company have?",
+          "a": "Start with the three to five packages you send most often, based on your recent quotes. Add more when you notice the same items showing up together again and again."
+        },
+        {
+          "q": "Should spares be part of a kit?",
+          "a": "Only if you send them every time. If spares depend on the show, list them as a separate line so the pull sheet matches the quote."
+        }
+      ]
     }
   ]
 }
