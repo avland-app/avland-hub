@@ -2,6 +2,42 @@
   "homeUpdated": "2026-10-20",
   "posts": [
     {
+      "slug": "corporate-event-av-quote",
+      "title": "How to quote AV for a corporate event",
+      "description": "Quote a corporate event by room: general session, breakouts and extras, with gear, crew and fees on separate lines. Includes a worked example.",
+      "keyword": "corporate event av quote",
+      "date": "2026-12-14",
+      "published": true,
+      "readMinutes": 6,
+      "image": "corporate-event-av-quote.jpg",
+      "imageAlt": "How to quote AV for a corporate event",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "how-to-write-an-av-quote",
+        "av-quote-revisions"
+      ],
+      "faq": [
+        {
+          "q": "How do I quote AV for a corporate event?",
+          "a": "Get the schedule and room list first, then price each room as its own package. Keep equipment, crew and fees on separate lines and list your assumptions."
+        },
+        {
+          "q": "Should crew be included in the equipment price?",
+          "a": "Either works, but be clear which you chose. Separate crew lines are easier to adjust when the schedule changes. If you bundle it, label the package 'includes labor.'"
+        },
+        {
+          "q": "How far ahead should a client confirm AV?",
+          "a": "As early as they can. Earlier confirmation gives you better gear and crew availability and gives the client time to send final content."
+        },
+        {
+          "q": "What if the venue has its own AV company?",
+          "a": "Ask the client to check the venue contract before you quote. Some venues require in-house AV or add fees for outside vendors, which changes what you can offer."
+        }
+      ],
+      "cta": "Build each room as its own package. 7 days free, no card needed."
+    },
+    {
       "slug": "av-crew-positions",
       "title": "How to quote AV crew positions (A1, V1, L1, TD)",
       "description": "AV crew positions explained: what A1, V1, L1 and TD mean, how to price each role, and how to write crew on a quote so clients understand it.",
