@@ -819,6 +819,41 @@
           "a": "As soon as the job wraps, ideally the same day. Count the due date from the invoice date, and put the payment terms on the invoice itself."
         }
       ]
+    },
+    {
+      "slug": "av-delivery-setup-strike-fees",
+      "title": "AV delivery, setup and strike fees explained",
+      "description": "How to price AV delivery, setup and strike as separate lines, with minimum calls, off-hours fees and a worked example you can adapt to your quotes.",
+      "keyword": "av delivery setup strike fees",
+      "date": "2027-01-01",
+      "published": true,
+      "readMinutes": 5,
+      "image": "av-delivery-setup-strike-fees.jpg",
+      "imageAlt": "AV delivery, setup and strike fees explained",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "av-crew-overtime-calculation",
+        "av-quote-revisions"
+      ],
+      "faq": [
+        {
+          "q": "Should delivery, setup and strike be one fee?",
+          "a": "Separate lines are easier to explain and adjust. Delivery depends on distance, setup and strike depend on crew hours. A single bundled fee hides both."
+        },
+        {
+          "q": "Is a minimum call normal?",
+          "a": "Yes. Published AV rate sheets, such as Berkeley's, list hour minimums on labor. A short job still costs you travel and a tech's time."
+        },
+        {
+          "q": "How do I charge for a late load-out?",
+          "a": "Use a labeled off-hours line or your overtime rate, and state the load-out window on the quote. Check local overtime rules for your crew."
+        },
+        {
+          "q": "Do I charge delivery for small kits?",
+          "a": "You can include it inside a stated radius, as long as the quote says so. Add a fee beyond that."
+        }
+      ]
     }
   ]
 }
