@@ -2,6 +2,37 @@
   "homeUpdated": "2026-10-20",
   "posts": [
     {
+      "slug": "quickbooks-for-av-companies",
+      "title": "QuickBooks for AV companies: what it does and doesn't",
+      "description": "QuickBooks for AV companies: what it handles well, where quoting rentals and crew gets awkward, how online payments work, and how to pair it with a quote tool.",
+      "keyword": "quickbooks for av companies",
+      "date": "2027-01-04",
+      "published": true,
+      "readMinutes": 6,
+      "image": "quickbooks-for-av-companies.jpg",
+      "imageAlt": "QuickBooks for AV companies: what it does and doesn't",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "av-quote-to-invoice",
+        "av-quote-revisions"
+      ],
+      "faq": [
+        {
+          "q": "Can QuickBooks handle AV rental quotes?",
+          "a": "It can hold a list of items with quantities and prices, which works for simple jobs. It does not calculate rental days, crew overtime or kits, so you do that math yourself."
+        },
+        {
+          "q": "Can clients pay a QuickBooks invoice by card or bank transfer?",
+          "a": "Yes, if you have a QuickBooks Payments account and turn those options on. Fees apply, and Intuit sets the rules, so check their current help page."
+        },
+        {
+          "q": "Do I need QuickBooks if I use GaffDesk?",
+          "a": "No. GaffDesk makes quotes and invoices on its own. The QuickBooks add-on is for companies that already keep their books in QuickBooks Online and want invoices to land there."
+        }
+      ]
+    },
+    {
       "slug": "corporate-event-av-quote",
       "title": "How to quote AV for a corporate event",
       "description": "Quote a corporate event by room: general session, breakouts and extras, with gear, crew and fees on separate lines. Includes a worked example.",
