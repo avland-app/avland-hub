@@ -819,6 +819,41 @@
           "a": "As soon as the job wraps, ideally the same day. Count the due date from the invoice date, and put the payment terms on the invoice itself."
         }
       ]
+    },
+    {
+      "slug": "av-rental-deposit-policy",
+      "title": "Deposits and cancellation terms for AV rentals",
+      "description": "AV rental deposit policy: how much to ask for, a cancellation fee schedule, and where to put the terms so clients agree to them before the job.",
+      "keyword": "av rental deposit policy",
+      "date": "2026-12-28",
+      "published": true,
+      "readMinutes": 5,
+      "image": "av-rental-deposit-policy.jpg",
+      "imageAlt": "Deposits and cancellation terms for AV rentals",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "av-quote-revisions",
+        "av-sub-rental"
+      ],
+      "faq": [
+        {
+          "q": "What deposit should an AV rental company ask for?",
+          "a": "Many shops ask for 25–50% of the quote at approval, with the balance due before or at delivery. Small gear-only rentals are often paid in full up front. Base the number on what you would lose if the job cancelled."
+        },
+        {
+          "q": "Is an AV rental deposit refundable?",
+          "a": "That is up to your terms. Say plainly whether it is refundable, partly refundable by a schedule, or credited to a rescheduled date, and put it in writing before the client approves."
+        },
+        {
+          "q": "When should the balance be due?",
+          "a": "Before delivery for new or small clients, or net 15 to 30 days after the event for established ones. Whatever you choose, put the due date on the quote and the invoice."
+        },
+        {
+          "q": "Do I need a lawyer for my cancellation terms?",
+          "a": "It is worth one review. Courts look at whether a fee is a reasonable estimate of your loss, and the rules vary by state, so have a lawyer check the wording once."
+        }
+      ]
     }
   ]
 }
