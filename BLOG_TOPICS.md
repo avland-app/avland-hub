@@ -41,7 +41,7 @@ Audience key: **O** = AV company owners/PMs, **F** = AV freelancers, **I** = ins
 | 29 | 10 | Wed | F | Keeping track of the AV companies you work for | av freelancer clients | How many companies you bill in a year | in review |
 | 30 | 10 | Fri | O | How to quote a livestream production | livestream production quote | A livestream setup you've run | in review |
 | 31 | 11 | Mon | A | Sales tax on AV rentals and labor (varies by state) | av rental sales tax | How California treats your jobs (general) | done |
-| 32 | 11 | Wed | O | Building the AV budget for an event | event av budget | A budget range for a typical event | |
+| 32 | 11 | Wed | O | Building the AV budget for an event | event av budget | A budget range for a typical event | in review |
 | 33 | 11 | Fri | I | Estimating labor hours for AV installs | av installation labor estimate | Hours a typical room takes | done |
 | 34 | 12 | Mon | A | From quote to invoice without retyping | av quote to invoice | Your old process before GaffDesk | done |
 | 35 | 12 | Wed | A | 7 AV quoting mistakes that cost money | av quoting mistakes | A mistake that cost you money | in review |
