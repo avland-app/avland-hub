@@ -2,6 +2,41 @@
   "homeUpdated": "2026-10-20",
   "posts": [
     {
+      "slug": "event-av-budget",
+      "title": "Building the AV budget for an event",
+      "description": "Event AV budget: price gear, crew, venue charges, delivery and streaming in five blocks, spot hidden venue fees and add a contingency.",
+      "keyword": "event av budget",
+      "date": "2027-01-11",
+      "published": true,
+      "readMinutes": 6,
+      "image": "event-av-budget.jpg",
+      "imageAlt": "Building the AV budget for an event",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "corporate-event-av-quote",
+        "av-crew-positions"
+      ],
+      "faq": [
+        {
+          "q": "How do I set the AV budget for an event?",
+          "a": "List what each room needs from the run of show, price it in blocks for gear, crew, venue charges, delivery and strike, and recording or streaming, then add a stated contingency."
+        },
+        {
+          "q": "What percentage of an event budget should go to AV?",
+          "a": "There is no standard share. It depends on whether the event is a simple meeting or a produced show, so build the number from the program instead of a percentage."
+        },
+        {
+          "q": "Why do venue charges change the AV budget?",
+          "a": "Venues often charge for power, rigging, internet and for bringing in an outside AV vendor. Read the contract for these before you finalize the budget."
+        },
+        {
+          "q": "How much contingency should I include?",
+          "a": "Use a higher percentage for new venues and unclear scope and a lower one for repeat clients and known rooms. Show it as its own line."
+        }
+      ]
+    },
+    {
       "slug": "corporate-event-av-quote",
       "title": "How to quote AV for a corporate event",
       "description": "Quote a corporate event by room: general session, breakouts and extras, with gear, crew and fees on separate lines. Includes a worked example.",
