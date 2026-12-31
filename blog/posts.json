@@ -819,6 +819,41 @@
           "a": "As soon as the job wraps, ideally the same day. Count the due date from the invoice date, and put the payment terms on the invoice itself."
         }
       ]
+    },
+    {
+      "slug": "livestream-production-quote",
+      "title": "How to quote a livestream production",
+      "description": "Livestream production quote: price capture, connection, crew and rehearsal as separate blocks, with a worked example and the assumptions to write down.",
+      "keyword": "livestream production quote",
+      "date": "2027-01-08",
+      "published": true,
+      "readMinutes": 6,
+      "image": "livestream-production-quote.jpg",
+      "imageAlt": "How to quote a livestream production",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "corporate-event-av-quote",
+        "av-crew-positions"
+      ],
+      "faq": [
+        {
+          "q": "How much should I charge for a livestream?",
+          "a": "There is no single number. Price the gear, the connection, the crew and the setup time as separate lines, based on your own rates, then check the total against the job. A one-camera stream and a six-camera show are different products."
+        },
+        {
+          "q": "Should I include internet in the quote?",
+          "a": "Either price a connection you control, or state in the quote that the client must provide a wired connection with a verified upload speed. Do not leave it unstated."
+        },
+        {
+          "q": "How much upload speed does a stream need?",
+          "a": "YouTube recommends 14 Mbps of video for 1080p at 30 fps with H.264, and 8 Mbps for 720p. Add audio, and leave headroom so the stream does not fail when the connection dips."
+        },
+        {
+          "q": "Do I charge for rehearsal?",
+          "a": "Yes. Rehearsal and a test stream are crew time and should appear as their own phase on the quote."
+        }
+      ]
     }
   ]
 }
