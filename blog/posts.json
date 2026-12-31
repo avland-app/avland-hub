@@ -2,6 +2,41 @@
   "homeUpdated": "2026-10-20",
   "posts": [
     {
+      "slug": "led-wall-rental-quote",
+      "title": "How to quote an LED wall rental",
+      "description": "Quote an LED wall rental: pick the pixel pitch, price panels, processor, rigging, crew and delivery on separate lines. Includes a worked example.",
+      "keyword": "led wall rental quote",
+      "date": "2027-01-06",
+      "published": true,
+      "readMinutes": 7,
+      "image": "led-wall-rental-quote.jpg",
+      "imageAlt": "How to quote an LED wall rental",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "multi-day-av-rental-pricing",
+        "corporate-event-av-quote"
+      ],
+      "faq": [
+        {
+          "q": "How do you price an LED wall rental?",
+          "a": "Price the panels by wall size and days, then add the processor, power and data, structure, crew and delivery as separate lines. The pixel pitch you choose is the biggest driver of the panel price."
+        },
+        {
+          "q": "What pixel pitch do I need?",
+          "a": "Start from the closest viewer. A common guideline is about one foot of distance per millimeter of pitch, and text-heavy content needs a finer pitch than video."
+        },
+        {
+          "q": "Should the crew be included in the wall price?",
+          "a": "Either works, but say which. Separate crew lines make it easier to change the schedule without repricing the wall."
+        },
+        {
+          "q": "Do I charge full rate for build and strike days?",
+          "a": "That is your call. Many companies charge a reduced rate for days when the wall is not showing. Whichever you pick, state it on the quote so there is no surprise on the invoice."
+        }
+      ]
+    },
+    {
       "slug": "corporate-event-av-quote",
       "title": "How to quote AV for a corporate event",
       "description": "Quote a corporate event by room: general session, breakouts and extras, with gear, crew and fees on separate lines. Includes a worked example.",
