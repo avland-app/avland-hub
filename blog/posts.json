@@ -2,6 +2,38 @@
   "homeUpdated": "2026-10-20",
   "posts": [
     {
+      "slug": "av-rental-software-small-business",
+      "title": "Rental software for small AV companies compared",
+      "description": "AV rental software for a small business: Current RMS, Rentman, Booqable, Goodshuffle Pro and GaffDesk compared on price and fit.",
+      "keyword": "av rental software small business",
+      "date": "2026-12-30",
+      "published": true,
+      "readMinutes": 5,
+      "image": "av-rental-software-small-business.jpg",
+      "imageAlt": "Rental software for small AV companies compared",
+      "imageWidth": 1600,
+      "imageHeight": 900,
+      "related": [
+        "av-quoting-spreadsheet",
+        "av-equipment-availability"
+      ],
+      "faq": [
+        {
+          "q": "What is the cheapest rental software for a small AV company?",
+          "a": "Of the five here, GaffDesk Basic has the lowest listed monthly price at $9.99, but it has limits on quotes, items and clients. Cheapest only helps if the tool solves your actual problem."
+        },
+        {
+          "q": "Do small AV companies need inventory tracking with barcodes?",
+          "a": "Usually only when gear moves in volume, several crews are out at once or losses are adding up. Before that, an availability check and a good pull sheet often cover it."
+        },
+        {
+          "q": "Can rental software replace QuickBooks?",
+          "a": "Generally no. Rental software handles quotes, gear and invoices. Keep your accounting system for the books and check that the two connect the way you need."
+        }
+      ],
+      "cta": "Quote your next job from your own gear list. 7 days free, no card needed."
+    },
+    {
       "slug": "corporate-event-av-quote",
       "title": "How to quote AV for a corporate event",
       "description": "Quote a corporate event by room: general session, breakouts and extras, with gear, crew and fees on separate lines. Includes a worked example.",
