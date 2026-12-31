@@ -55,6 +55,7 @@ BLOG_GUIDE.md). Numbering continues from 37. When: `next`, a date window
 
 | # | Aud | Working title | Target keyword | Real detail to ask Kambiz | When | Why it's worth writing | Status |
 |---|---|---|---|---|---|---|---|
+| 37 | F | How to raise your rates as an AV freelancer | raise av freelancer rates | How AV companies react when a freelancer raises rates (one example, no names) | anytime | Plan ran out of rows; January is when freelancers reset rates; distinct from #8 and #23 | in review |
 
 ## Idea notes
 
